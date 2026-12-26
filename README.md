@@ -1,6 +1,10 @@
 # Contrastive Knowledge Graph Error Detection
 Pytorch-based implementation of CAGED, and the description of the model and the results can be found in the paper: "Contrastive Knowledge Graph Error Detection".
 
+**PolyU X AI Lab project edition (Python 3.14)** · [Source and setup](./project-edition/) · [Download CAGED.zip](https://github.com/DEEP-PolyU/CAGED_CIKM22/releases/download/project-v1/CAGED.zip) · [Data guide](https://www4.comp.polyu.edu.hk/~xiaohuang/knowledge-graph-datasets.html#caged) · [Project tutorial](https://www4.comp.polyu.edu.hk/~xiaohuang/knowledge-graph-learning.html#method-caged)
+
+The original implementation remains at the repository root. The separately maintained project edition includes an offline example. Its README describes differences from the original paper.
+
 ## Requirements
 
 All the required packages can be installed by running `pip install -r requirements.txt`.
